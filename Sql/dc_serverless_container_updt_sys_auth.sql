@@ -1,0 +1,15 @@
+create table if not exists dc_serverless_container_updt_sys_auth(
+dcs_console_id Integer not null,
+dcs_console_owner varchar(255) null,
+active_account char null,
+dcs_console_type_id Integer null,
+dcs_console_type varchar(255) null,
+dcs_console_status varchar(255) null,
+dcs_console_description Integer null,
+authorizer_count Integer null,
+auth_country varchar(255) null,
+auth_region_code Integer null,
+exceptions varchar(255) null,
+status varchar(255) null,
+remarks varchar(255) null,
+constraint dc_serverless_container_updt_sys_auth_pk primary key(dcs_console_id));

@@ -1,0 +1,16 @@
+create table if not exists dc_serverless_container_updt_sys(
+enterprise_code Integer not null,
+dcs_console_code Integer null,
+dcs_console_code_position varchar(255) null,
+dcs_console_code_length varchar(255) null,
+dcs_console_digits_position varchar(255) null,
+dcs_console_digits_length varchar(255) null,
+file_holding_position char null,
+file_length varchar(255) null,
+required_meta_position varchar(255) null,
+required_meta_length varchar(255) null,
+del_allowed varchar(255) null,
+force_del varchar(255) null,
+purge_space_name varchar(255) null,
+future_dated_code varchar(255) null,
+constraint dc_serverless_container_updt_sys_pk primary key(enterprise_code));
